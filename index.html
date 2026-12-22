@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dasthagiri Gagguturu | Applied AI and Machine Learning Engineer</title>
+<meta name="description" content="Applied machine learning projects in NLP, computer vision and intelligent applications by Dasthagiri Gagguturu, with honest evaluation notes.">
+<meta name="theme-color" content="#0b0d2e">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dasthagiri Gagguturu | Applied AI and Machine Learning Engineer">
+<meta property="og:description" content="Applied machine learning projects in NLP and computer vision, with honest evaluation notes.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%A0%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef1f6;--fg:#141a2e;--mute:#4a5270;--blue:#2342c9;--pen:#c9293b;--rule:rgba(20,26,46,.11);--card:rgba(255,255,255,.65);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12161f;--fg:#e6e9f2;--mute:#a3abc4;--blue:#8aa2ff;--pen:#ff8795;--rule:rgba(230,233,242,.09);--card:rgba(255,255,255,.04)}}
+:root[data-theme="dark"]{--bg:#12161f;--fg:#e6e9f2;--mute:#a3abc4;--blue:#8aa2ff;--pen:#ff8795;--rule:rgba(230,233,242,.09);--card:rgba(255,255,255,.04)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--fg);background-color:var(--bg);background-image:linear-gradient(var(--rule) 1px,transparent 1px),linear-gradient(90deg,var(--rule) 1px,transparent 1px);background-size:30px 30px;font:400 19px/1.7 "Source Serif 4",Georgia,serif}
+h1,h2,h3,.sans{font-family:"Familjen Grotesk",system-ui,sans-serif}
+a{color:var(--blue);text-underline-offset:4px}
+:focus-visible{outline:2px solid var(--pen);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 clamp(18px,5vw,44px)}
+.top{display:flex;justify-content:space-between;align-items:baseline;padding:26px 0;font-family:"Familjen Grotesk",sans-serif;font-size:17px}
+.top nav{display:flex;gap:24px}.top a{color:var(--fg);text-decoration:none}.top a:hover{color:var(--pen)}
+.hero{display:grid;grid-template-columns:1.15fr 1fr;gap:30px;align-items:center;min-height:78vh;padding-bottom:40px}
+h1{font-size:clamp(46px,7.4vw,98px);font-weight:700;letter-spacing:-.035em;line-height:.96;margin:0 0 26px}
+.lede{max-width:34em;color:var(--mute);margin:0 0 26px}
+.fig{position:relative}
+#stage{display:block;width:100%;aspect-ratio:1;touch-action:pan-y;cursor:grab}
+#stage:active{cursor:grabbing}
+.note{position:absolute;font:600 25px/1 "Caveat",cursive;color:var(--pen);transform:rotate(-5deg);pointer-events:none;white-space:nowrap}
+.n1{left:2%;top:6%}.n2{right:0;bottom:12%;transform:rotate(4deg)}.n3{left:30%;bottom:-2%}
+figcaption{font-style:italic;font-size:15px;color:var(--mute);margin-top:6px;max-width:44ch}
+section{padding:70px 0;border-top:2px solid var(--fg)}
+h2{font-size:clamp(30px,4.4vw,48px);font-weight:700;letter-spacing:-.02em;margin:0 0 30px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:48px}
+.row p{margin:0 0 1.15em;max-width:36em}
+aside{font:600 23px/1.15 "Caveat",cursive;color:var(--pen)}
+aside p{margin:0 0 20px;transform:rotate(-2deg)}
+.proj{margin-bottom:64px}
+.proj h3{font-size:clamp(26px,3.4vw,38px);margin:0 0 4px;letter-spacing:-.015em}
+.fn{font-style:italic;color:var(--mute);margin:0 0 18px;font-size:16px}
+.tags{font:500 16px/1.5 "Familjen Grotesk",sans-serif;margin:0 0 16px;color:var(--blue)}
+.lim{border-left:3px solid var(--pen);padding:4px 0 4px 16px;background:var(--card)}
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:30px}
+.sk h3{font-size:22px;margin:0 0 8px}.sk p{margin:0;color:var(--mute)}
+footer{padding:70px 0 90px;border-top:2px solid var(--fg)}
+.links{display:flex;gap:22px;flex-wrap:wrap;font-family:"Familjen Grotesk",sans-serif;font-size:20px}
+@media (max-width:860px){.hero{grid-template-columns:1fr;min-height:0}.row{grid-template-columns:1fr;gap:10px}aside{margin-top:8px}.n3{display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.role{font-size:20px;font-weight:500;color:var(--blue);margin:0 0 14px}
+.lb{font:600 16px "Familjen Grotesk",sans-serif;color:var(--blue);margin-right:8px}
+.cm{border-collapse:collapse;margin:6px 0 4px;font-size:16px;max-width:100%}
+.cm caption{caption-side:bottom;text-align:left;font:italic 15px "Source Serif 4",serif;color:var(--mute);padding-top:6px}
+.cm th,.cm td{border:1px solid var(--rule);padding:7px 12px;text-align:center}.cm tbody th{text-align:left}
+.cm td.bad{color:var(--pen);font-weight:700}
+#reset{font:500 15px "Familjen Grotesk",sans-serif;color:var(--fg);background:var(--card);border:1px solid var(--rule);border-radius:999px;padding:4px 14px;cursor:pointer;margin-top:8px}
+#fb{width:100%;display:none;color:var(--mute)}#fb .a{fill:var(--blue)}#fb .b{fill:var(--pen)}
+#bg{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.wrap{position:relative;z-index:1}
+.hero{display:block;min-height:80vh;padding:9vh 0 40px}
+.hero h1{max-width:13ch;font-size:clamp(48px,9vw,118px)}
+.hero h1,.hero .lede,.hero .role{text-shadow:0 0 16px var(--bg),0 0 5px var(--bg)}
+.hint{font:600 24px/1.2 "Caveat",cursive;color:var(--pen);margin:28px 0 0;transform:rotate(-1.5deg);max-width:26em;text-shadow:0 0 10px var(--bg)}
+section{padding:70px 22px;margin:0 -18px;background:color-mix(in srgb,var(--bg) 86%,transparent)}
+footer .wrap{background:color-mix(in srgb,var(--bg) 86%,transparent);padding-top:40px;padding-bottom:40px}
+#tag{position:fixed;left:max(18px,env(safe-area-inset-left,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:5;font:600 22px "Caveat",cursive;color:var(--pen);pointer-events:none;text-shadow:0 0 8px var(--bg)}
+#bg{background:radial-gradient(ellipse at 68% 42%,#1c1556 0%,#0b0d2e 46%,#03040e 100%)}
+.top,.hero{color:#f1f4ff}.top a{color:#f1f4ff}.top a:hover{color:#ff9db8}
+.hero .role{color:#7de7f0}.hero .lede{color:#c9d3f7}.hero a{color:#a9dcff}.hero a:hover{color:#ff9db8}
+.hero h1,.hero .lede,.hero .role{text-shadow:0 2px 28px rgba(3,4,14,.75)}
+.hint{color:#ff9db8;text-shadow:0 2px 14px rgba(3,4,14,.8)}
+section{background-color:var(--bg);background-image:linear-gradient(var(--rule) 1px,transparent 1px),linear-gradient(90deg,var(--rule) 1px,transparent 1px);background-size:30px 30px;box-shadow:0 10px 60px rgba(3,4,14,.45)}
+section+section{margin-top:26px}
+footer .wrap{background-color:var(--bg);background-image:linear-gradient(var(--rule) 1px,transparent 1px),linear-gradient(90deg,var(--rule) 1px,transparent 1px);background-size:30px 30px}
+:root:root:root{--bg:#0b0d2e;--fg:#eef1ff;--mute:#b6c0e8;--blue:#9db8ff;--pen:#ffa6c4;--rule:rgba(255,255,255,.07);--card:rgba(255,255,255,.06)}
+#bg{background:radial-gradient(ellipse at 66% 40%,#1a1a58 0%,#0b0d2e 50%,#04050f 100%)}
+section,footer .wrap{background-color:rgba(8,10,36,.5);background-image:linear-gradient(var(--rule) 1px,transparent 1px),linear-gradient(90deg,var(--rule) 1px,transparent 1px);background-size:30px 30px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);box-shadow:none;border-top:1px solid rgba(255,255,255,.14)}
+body{background:#04050f}
+.lim{background:rgba(255,255,255,.05)}
+</style>
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+
+<div class="wrap">
+<div class="top"><b>Dasthagiri Gagguturu</b><nav aria-label="Main"><a href="#work">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav></div>
+<header class="hero">
+<div>
+<h1>Software that learns to read faces and text.</h1>
+<p class="role">AI/ML Engineer: machine learning, NLP and computer vision</p>
+<p class="lede">I work on applied machine learning problems in text classification and computer vision. My projects explore how models interpret information and support practical decisions, and I pay close attention to the difference between a working demonstration and a system whose behaviour has been properly evaluated.</p>
+<div class="links"><a href="#work">Explore selected work</a><a href="https://github.com/GIRI6305" rel="noopener">View source code</a></div>
+<p class="hint">Move your cursor through the galaxy and the light bends around it. Click to send a shockwave.</p>
+</div>
+</header>
+</div>
+
+<div class="wrap">
+<section id="about"><div class="row"><div>
+<h2>About</h2>
+<p>My work sits around a simple question: how can software extract useful information from data that is difficult to interpret directly? I explore it through applied projects in text classification and computer vision, treating each one as a chance to examine the whole process: understanding the data, choosing an approach, implementing a model, and connecting its output to an application.</p>
+<p>I am particularly interested in the decisions that shape model behaviour: how imbalanced data affects evaluation, how thresholds influence predictions, how changing image conditions affect recognition, and how sensitive information should be handled. These details matter because a model’s output is only useful when its limitations are understood.</p></div>
+<aside><p>I label what is pretrained and what I trained. It saves everyone time.</p></aside></div></section>
+
+<section id="work"><h2>Selected work</h2>
+
+<article class="proj"><div class="row"><div>
+<h3>Fig. 1. JobSafe: detecting deceptive job advertisements</h3>
+<p class="tags">Python, scikit-learn, TF-IDF, logistic regression, Flask</p>
+<p><span class="lb">Problem</span>Fraudulent job postings are rare but costly, and genuine ones vastly outnumber them. The task is to flag the suspicious ones from their text.</p>
+<p><span class="lb">Method</span>Each posting’s title, location, company profile, description and requirements are joined into one document and converted into a sparse TF-IDF vector over the 5,000 most frequent terms. A logistic regression is trained on an 80/20 split, and the saved model and vectoriser are served through a Flask interface that returns a verdict for pasted text.</p>
+<p><span class="lb">Evaluation</span>I re-ran the repository’s training script (random seed 42) to measure it properly. The dataset has 17,880 postings, 866 of them fraudulent. The script drops every row with a missing text field, which leaves 12,501 postings and only 268 fraudulent ones. On 2,501 held-out postings, 47 of them fraudulent, accuracy is 98.9%, yet always answering “legitimate” would score 98.1%. For the fraud class, precision is 100% and recall is 40%: the model raises no false alarms but misses 28 of 47 fraudulent postings.</p>
+<table class="cm"><caption>Fig. 1b. Confusion matrix on the held-out postings, December 2026.</caption><thead><tr><th></th><th>Predicted legitimate</th><th>Predicted fraudulent</th></tr></thead><tbody><tr><th>Actually legitimate</th><td>2,454</td><td>0</td></tr><tr><th>Actually fraudulent</th><td class="bad">28</td><td>19</td></tr></tbody></table>
+<p class="lim"><span class="lb">Limitations and next experiment</span>Accuracy hides the real weakness, which is recall on fraud. I will test class weighting, keep rows with missing fields instead of dropping them, lower the decision threshold, and report a precision-recall curve.</p>
+<a href="https://github.com/GIRI6305/jobsafe-project" rel="noopener">Source code</a></div>
+<aside><p>The only model here that I trained myself.</p></aside></div></article>
+
+<article class="proj"><div class="row"><div>
+<h3>Fig. 2. Real-time facial expression classification</h3>
+<p class="tags">Python, OpenCV, DeepFace, NumPy</p>
+<p><span class="lb">Problem</span>Classify the visible facial expression in a live webcam feed and show it on screen.</p>
+<p><span class="lb">Method</span>OpenCV’s Haar cascade scans each frame for faces. For every face found, the pretrained DeepFace network returns the dominant expression, which is drawn onto the video. The classifier runs only when a face is present, and camera or model failures are caught instead of crashing the window.</p>
+<p class="lim"><span class="lb">Limitations and next experiment</span>The classifier is pretrained, so I make no accuracy claim of my own. An expression is also a visible pattern, not proof of what someone feels. Next I will train a convolutional network in PyTorch on a public expression dataset, benchmark it against this baseline, and test different lighting and camera angles.</p>
+<a href="https://github.com/GIRI6305/emotion_detection" rel="noopener">Source code</a></div>
+<aside><p>Pretrained! Next: build my own CNN and compare.</p></aside></div></article>
+
+<article class="proj"><div class="row"><div>
+<h3>Fig. 3. Smart Attendance: face recognition</h3>
+<p class="tags">Python, OpenCV, face_recognition, Streamlit, pandas</p>
+<p><span class="lb">Problem</span>Record attendance from a camera instead of a roll call.</p>
+<p><span class="lb">Method</span>Enrolment captures twenty photographs per person. The face_recognition library detects each face with a HOG descriptor and compresses it into a 128-dimensional encoding, so recognition becomes a nearest-neighbour comparison against stored encodings. A match appends the person’s name and a timestamp to a CSV file, and a Streamlit dashboard behind an administrator login shows and downloads the records. No neural network was trained here.</p>
+<p class="lim"><span class="lb">Limitations and next experiment</span>I haven’t measured error rates across lighting and camera angles, or set a rejection threshold for unknown faces. The login is a simple one, not production security. Biometric data needs consent and protection, so a real deployment should store encodings rather than photographs.</p>
+<a href="https://github.com/GIRI6305/smart_attendance_system" rel="noopener">Source code</a></div>
+<aside><p>Faces become numbers; matching becomes distance.</p></aside></div></article>
+</section>
+
+<section id="skills"><h2>Skills</h2>
+<div class="sk">
+<div><h3>Machine learning and NLP</h3><p>Python, scikit-learn, TF-IDF, logistic regression, text classification, model persistence.</p></div>
+<div><h3>Computer vision</h3><p>OpenCV, DeepFace, face_recognition, NumPy, face detection, facial encodings.</p></div>
+<div><h3>Data and application tools</h3><p>pandas, Flask, Streamlit, SQL, Git, GitHub.</p></div>
+<div><h3>Current technical development</h3><p>PyTorch and convolutional networks, model evaluation, LLM applications, retrieval-augmented generation, MLOps basics.</p></div>
+</div></section>
+
+<section id="education"><h2>Education</h2>
+<p style="max-width:36em;margin:0">B.Tech in Computer Science and Engineering, Dr. M.G.R. Educational and Research Institute, Chennai. 2022 to 2026, CGPA 8.0 out of 10.</p></section>
+</div>
+
+<footer id="contact"><div class="wrap">
+<h2>Get in touch</h2>
+<p style="max-width:34em;color:var(--mute)">I’m looking for an entry-level AI/ML engineering role. If you’d like to talk about a project, a role, or a flaw in one of mine, write to me.</p>
+<div class="links"><a href="mailto:dasthagiri630@gmail.com">dasthagiri630@gmail.com</a><a href="https://github.com/GIRI6305" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/dasthagiri-g/" rel="noopener">LinkedIn</a></div>
+</div></footer>
+
+<script src="vendor/three.min.js"></script>
+<script>
+(function(){
+try{
+var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,small=innerWidth<700,wide=innerWidth>900;
+var cv=document.getElementById('bg'),R=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:false});
+var PR=Math.min(devicePixelRatio,2);R.setPixelRatio(PR);
+var S=new THREE.Scene(),C=new THREE.PerspectiveCamera(50,1,.1,80);C.position.set(0,0,10);
+var G=new THREE.Group();S.add(G);
+var n=small?14000:48000,pos=new Float32Array(n*3),aR=new Float32Array(n),aS=new Float32Array(n),i;
+for(i=0;i<n;i++){var r=Math.pow(Math.random(),1.55),arm=i%3,sp=(Math.random()-.5)*(.7-.4*r),th=arm*2.0944+r*4.2+sp,rad=r*6.2+.05;
+pos[i*3]=Math.cos(th)*rad;pos[i*3+2]=Math.sin(th)*rad;pos[i*3+1]=(Math.random()-.5)*.55*Math.pow(1-r,2.2)+(Math.random()-.5)*.08;aR[i]=r;aS[i]=Math.random()}
+var vs='attribute float aR,aS;uniform float uT,uHue,uSign,uK,uAsp,uPR;uniform vec2 uM,uKP;varying vec3 vC;varying float vB;'+
+'vec3 pal(float t){t=fract(t)*3.;float k=floor(t),f=smoothstep(0.,1.,fract(t));vec3 a=vec3(.31,.49,1.),b=vec3(.55,.36,.96),c=vec3(.93,.52,.82);'+
+'if(k<1.)return mix(a,b,f);if(k<2.)return mix(b,c,f);return mix(c,a,f);}'+
+'void main(){vec3 p=position;float ang=uT*.13/(.25+aR*1.5);float c=cos(ang),s=sin(ang);p.xz=vec2(c*p.x-s*p.z,s*p.x+c*p.z);p.y+=sin(uT*.7+aR*14.+aS*6.)*.04;'+
+'vec4 mv=modelViewMatrix*vec4(p,1.);vec4 cp=projectionMatrix*mv;vec2 nd=cp.xy/cp.w;vec2 d=(nd-uM)*vec2(uAsp,1.);float dist=length(d);float f=exp(-dist*dist*8.);'+
+'vec2 dir=normalize(d+vec2(1e-4))/vec2(uAsp,1.);cp.xy+=dir*uSign*f*.2*cp.w;'+
+'vec2 e=(nd-uKP)*vec2(uAsp,1.);float ring=exp(-pow((length(e)-uK*1.1)*6.,2.))*exp(-uK*1.3);cp.xy+=normalize(e+vec2(1e-4))/vec2(uAsp,1.)*ring*.12*cp.w;'+
+'vB=f+ring*1.6;vC=pal(aR*.85+uHue+aS*.07);gl_Position=cp;gl_PointSize=(1.1+aS*2.4)*uPR*(9./-mv.z)*1.5*(1.+vB*.8);}';
+var fs='varying vec3 vC;varying float vB;void main(){float r=length(gl_PointCoord-.5);if(r>.5)discard;float a=smoothstep(.5,.05,r);gl_FragColor=vec4(vC*(.75+vB*1.3),a*(.5+.4*vB));}';
+var U={uT:{value:0},uHue:{value:0},uSign:{value:1},uK:{value:9},uAsp:{value:1},uPR:{value:PR},uM:{value:new THREE.Vector2(9,9)},uKP:{value:new THREE.Vector2(9,9)}};
+var g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.BufferAttribute(pos,3));g.setAttribute('aR',new THREE.BufferAttribute(aR,1));g.setAttribute('aS',new THREE.BufferAttribute(aS,1));
+G.add(new THREE.Points(g,new THREE.ShaderMaterial({uniforms:U,vertexShader:vs,fragmentShader:fs,transparent:true,depthWrite:false,blending:THREE.AdditiveBlending})));
+var m=small?500:2200,sp=new Float32Array(m*3);for(i=0;i<m;i++){var u=Math.random()*6.283,v=Math.acos(2*Math.random()-1),q=18+Math.random()*22;sp[i*3]=q*Math.sin(v)*Math.cos(u);sp[i*3+1]=q*Math.cos(v);sp[i*3+2]=q*Math.sin(v)*Math.sin(u)-8}
+var sg=new THREE.BufferGeometry();sg.setAttribute('position',new THREE.BufferAttribute(sp,3));
+var stars=new THREE.Points(sg,new THREE.PointsMaterial({size:.07,color:0xc9d4ff,transparent:true,opacity:.75,blending:THREE.AdditiveBlending,depthWrite:false}));S.add(stars);
+var cc=document.createElement('canvas');cc.width=cc.height=128;var x=cc.getContext('2d'),gr=x.createRadialGradient(64,64,0,64,64,64);gr.addColorStop(0,'rgba(255,240,230,.9)');gr.addColorStop(.25,'rgba(236,140,205,.4)');gr.addColorStop(1,'rgba(100,80,255,0)');x.fillStyle=gr;x.fillRect(0,0,128,128);
+var core=new THREE.Sprite(new THREE.SpriteMaterial({map:new THREE.CanvasTexture(cc),blending:THREE.AdditiveBlending,transparent:true,depthWrite:false}));core.scale.set(4.2,4.2,1);G.add(core);
+G.rotation.x=.95;G.rotation.z=-.18;
+var mx=0,my=0,sy=0,hue=0,hueT=0,sign=1,last=0,t0=performance.now(),tl=t0,kT=-99;
+function ndc(e){return[e.clientX/innerWidth*2-1,-(e.clientY/innerHeight*2-1)]}
+function move(e){var p=ndc(e);mx=p[0];my=p[1];U.uM.value.set(p[0],p[1]);var t=performance.now();if(t-last>500){sign=-sign;hueT+=.16+Math.random()*.2}last=t}
+function click(e){var p=ndc(e);U.uKP.value.set(p[0],p[1]);kT=performance.now()}
+if(!reduce){addEventListener('pointermove',move);addEventListener('pointerdown',function(e){move(e);click(e)});addEventListener('pointerleave',function(){U.uM.value.set(9,9)})}
+addEventListener('scroll',function(){sy=scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)},{passive:true});
+function size(){var a=innerWidth/innerHeight;R.setSize(innerWidth,innerHeight,false);C.aspect=a;C.updateProjectionMatrix();U.uAsp.value=a;wide=innerWidth>900;G.position.x=wide?2.6:0}
+addEventListener('resize',size);size();
+function frame(){var t=performance.now(),dt=Math.min(.05,(t-tl)/1000);tl=t;U.uT.value=(t-t0)/1000;
+hue+=(hueT-hue)*.03;U.uHue.value=hue;U.uSign.value+=(sign-U.uSign.value)*.08;U.uK.value=(t-kT)/1000;
+G.rotation.y+=(mx*.35+sy*1.4-G.rotation.y)*.04;G.rotation.x+=(.95+my*.12+sy*.18-G.rotation.x)*.04;G.position.x+=((wide?2.6-sy*1.8:0)-G.position.x)*.05;C.position.z+=(10-sy*1.2-C.position.z)*.05;
+stars.rotation.y+=dt*.01;R.render(S,C)}
+if(reduce){frame()}else{(function loop(){frame();requestAnimationFrame(loop)})()}
+}catch(e){document.getElementById('bg').style.display='none'}
+})();
+</script>
+</body>
+</html>
